@@ -36,11 +36,16 @@
       "dueDate": "2026-12-07",
       "dueLabel": "Mon, Dec 7",
       "done": false,
-      "notes": "Covers Sections 4.1–4.5 (Exponential & Logarithmic functions, properties of logs, growth/decay). You have a 99% right now — averaging ~69% across Test 4 and the Final locks in an A.",
-      "links": [],
+      "notes": "Covers Sections 4.2–4.5 (Log graphs/domain, log properties, exp/log equations, growth/decay). You have a 99% right now — averaging ~69% across Test 4 and the Final locks in an A. Already scored 9/10 on 4.4–4.5 practice (5/5 on 4.5); focus today on 4.2–4.3 (#1–35 on Review PDF). TI-84 tips: ALPHA+Y= (n/d), logBASE, STO→X to check choices, and ALWAYS check log domains.",
+      "links": [
+        { "label": "Test 4 Review PDF (#1–60 + Key)", "url": "https://drive.google.com/file/d/1mhbQunFpV96XVJ7g90HbSvxxPjtwR33g/view?usp=drivesdk" },
+        { "label": "College Algebra Drive Folder", "url": "https://drive.google.com/drive/folders/1Mnlygyk4GLg-FusA4ebwCXpWjjthEJLV" }
+      ],
       "steps": [
-        { "id": "m4-1", "text": "Review 4.2–4.3 (Logarithms & log properties)", "done": false },
-        { "id": "m4-2", "text": "Review 4.4–4.5 (Exp/log equations & growth/decay)", "done": false }
+        { "id": "m4-1", "text": "Master 4.4–4.5 (exp/log equations, 4-log cross-multiply, growth/decay, half-life, logistic, base e) — scored 9/10!", "done": true },
+        { "id": "m4-2", "text": "Review 4.2: evaluating logs, log graph shifts/reflections & domain (Test 4 Review #1–20)", "done": false },
+        { "id": "m4-3", "text": "Review 4.3: expanding & condensing log expressions (Test 4 Review #21–35)", "done": false },
+        { "id": "m4-4", "text": "Quick final check on tricky Test 4 Review #36–60 (watch sign flips & extraneous log answers)", "done": false }
       ]
     },
     {
@@ -74,11 +79,15 @@
       "dueDate": "2026-12-10",
       "dueLabel": "Thu, Dec 10",
       "done": false,
-      "notes": "Cumulative final (20% of grade in D2L). Review class is Tue, Dec 8.",
-      "links": [],
+      "notes": "Cumulative final (20% of grade in D2L). Review class is Tue, Dec 8. Final Exam Review PDF is in your College Algebra Drive folder.",
+      "links": [
+        { "label": "Final Exam Review PDF", "url": "https://drive.google.com/file/d/1Qr-HbNqJTMAmqoQn-snfrbyY2OZNxyls/view?usp=drivesdk" },
+        { "label": "College Algebra Drive Folder", "url": "https://drive.google.com/drive/folders/1Mnlygyk4GLg-FusA4ebwCXpWjjthEJLV" }
+      ],
       "steps": [
         { "id": "mf-1", "text": "Attend Final Exam Review (Tue, Dec 8)", "done": false },
-        { "id": "mf-2", "text": "Review quadratics, functions, inverses, systems & logs", "done": false }
+        { "id": "mf-2", "text": "Work through Final Exam Review PDF (quadratics, functions, inverses, systems & logs)", "done": false },
+        { "id": "mf-3", "text": "Drill any weak topics from the review packet before Thursday", "done": false }
       ]
     },
     {
