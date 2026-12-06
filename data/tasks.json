@@ -45,17 +45,26 @@
     },
     {
       "id": "sls-project",
-      "title": "SLS Project",
+      "title": "SLS Capstone Project (Cal Poly SLO)",
       "course": "SLS",
       "dueDate": "2026-12-07",
       "dueLabel": "Mon, Dec 7",
       "done": false,
-      "notes": "Letter of Recommendation and Scholarship Search are finished.",
-      "links": [],
+      "notes": "Cal Poly San Luis Obispo (STEM) trifold vision board + written portfolio (9 pts total). Letter of Rec, 1-page BigFuture scholarship essay, 5 Ps research, B&W 1-page-per-category poster cards, and printable Cal Poly logo PDF are all ready — just print, assemble board, and prep 5-min peer mentor presentation.",
+      "links": [
+        { "label": "SLS Capstone Google Doc", "url": "https://docs.google.com/document/d/1BGXr50lK25yJS245kLIQ9kl3HhAMqIi6CLnu9Ag8JC4/edit" },
+        { "label": "Poster Cards Tab (B&W Print)", "url": "https://docs.google.com/document/d/1BGXr50lK25yJS245kLIQ9kl3HhAMqIi6CLnu9Ag8JC4/edit?tab=t.t2a02jm3u0iv" },
+        { "label": "Cal Poly Logo Tracing PDF", "url": "https://drive.google.com/file/d/10TMHd_E2gjx38xic_neGNLUf37MwVVD9/view" },
+        { "label": "Capstone Instructions PDF", "url": "https://drive.google.com/file/d/14eeOBUHXAAAdRQOKFGEV_qMfQsV_SxVK/view" }
+      ],
       "steps": [
-        { "id": "sls-1", "text": "Letter of Recommendation", "done": true },
-        { "id": "sls-2", "text": "Scholarship Search", "done": true },
-        { "id": "sls-3", "text": "Complete remaining project sections & submit", "done": false }
+        { "id": "sls-1", "text": "Research Cal Poly SLO (5 Ps: Programs, Place, People, Process, Price)", "done": true },
+        { "id": "sls-2", "text": "Write & polish Personal Letter of Recommendation (3+ paragraphs)", "done": true },
+        { "id": "sls-3", "text": "Write & polish BigFuture Scholarship essay (1 page, double-spaced, 12pt)", "done": true },
+        { "id": "sls-4", "text": "Print B&W Poster Cards (5 pages), Cal Poly tracing logo, and campus/STEM photos", "done": false },
+        { "id": "sls-5", "text": "Assemble trifold vision board with all 5 Ps", "done": false },
+        { "id": "sls-6", "text": "Print Letter of Rec & BigFuture Scholarship essay to turn in", "done": false },
+        { "id": "sls-7", "text": "Practice 5-minute presentation for peer mentor group (Mon, Dec 7)", "done": false }
       ]
     },
     {
