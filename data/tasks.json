@@ -1,0 +1,134 @@
+{
+  "updatedAt": "2026-12-06",
+  "tasks": [
+    {
+      "id": "dockswell-film-2",
+      "title": "Film Assignment 2",
+      "course": "Dockswell",
+      "dueDate": "2026-12-06",
+      "dueLabel": "Sun, Dec 6 (Tonight)",
+      "done": false,
+      "notes": "Due tonight.",
+      "links": [],
+      "steps": [
+        { "id": "df2-1", "text": "Finish Film Assignment 2", "done": false },
+        { "id": "df2-2", "text": "Proofread & submit before midnight", "done": false }
+      ]
+    },
+    {
+      "id": "oneill-submission",
+      "title": "O'Neill Group Project — Submit",
+      "course": "O'Neill",
+      "dueDate": "2026-12-06",
+      "dueLabel": "Sun, Dec 6 (Today)",
+      "done": false,
+      "notes": "Your part is already done — submitting with the group today.",
+      "links": [],
+      "steps": [
+        { "id": "on-sub-1", "text": "Complete individual part", "done": true },
+        { "id": "on-sub-2", "text": "Confirm final group submission today", "done": false }
+      ]
+    },
+    {
+      "id": "mac1105-test-4",
+      "title": "College Algebra — Test #4",
+      "course": "College Algebra",
+      "dueDate": "2026-12-07",
+      "dueLabel": "Mon, Dec 7",
+      "done": false,
+      "notes": "Covers Sections 4.1–4.5 (Exponential & Logarithmic functions, properties of logs, growth/decay). You have a 99% right now — averaging ~69% across Test 4 and the Final locks in an A.",
+      "links": [],
+      "steps": [
+        { "id": "m4-1", "text": "Review 4.2–4.3 (Logarithms & log properties)", "done": false },
+        { "id": "m4-2", "text": "Review 4.4–4.5 (Exp/log equations & growth/decay)", "done": false }
+      ]
+    },
+    {
+      "id": "sls-project",
+      "title": "SLS Project",
+      "course": "SLS",
+      "dueDate": "2026-12-07",
+      "dueLabel": "Mon, Dec 7",
+      "done": false,
+      "notes": "Letter of Recommendation and Scholarship Search are finished.",
+      "links": [],
+      "steps": [
+        { "id": "sls-1", "text": "Letter of Recommendation", "done": true },
+        { "id": "sls-2", "text": "Scholarship Search", "done": true },
+        { "id": "sls-3", "text": "Complete remaining project sections & submit", "done": false }
+      ]
+    },
+    {
+      "id": "mac1105-final",
+      "title": "College Algebra — Final Exam",
+      "course": "College Algebra",
+      "dueDate": "2026-12-10",
+      "dueLabel": "Thu, Dec 10",
+      "done": false,
+      "notes": "Cumulative final (20% of grade in D2L). Review class is Tue, Dec 8.",
+      "links": [],
+      "steps": [
+        { "id": "mf-1", "text": "Attend Final Exam Review (Tue, Dec 8)", "done": false },
+        { "id": "mf-2", "text": "Review quadratics, functions, inverses, systems & logs", "done": false }
+      ]
+    },
+    {
+      "id": "dockswell-unit-3",
+      "title": "Dockswell Unit 3 Test",
+      "course": "Dockswell",
+      "dueDate": "2026-12-10",
+      "dueLabel": "Thu, Dec 10",
+      "done": false,
+      "notes": "Unit 3 exam next Thursday.",
+      "links": [],
+      "steps": [
+        { "id": "du3-1", "text": "Review Unit 3 notes and key terms", "done": false },
+        { "id": "du3-2", "text": "Complete practice / study guide", "done": false }
+      ]
+    },
+    {
+      "id": "dockswell-swa-2",
+      "title": "Short Writing Assignment 2 — Final Draft",
+      "course": "Dockswell",
+      "dueDate": "2026-12-11",
+      "dueLabel": "Fri, Dec 11",
+      "done": false,
+      "notes": "Rough draft started; final draft due next Friday.",
+      "links": [],
+      "steps": [
+        { "id": "dswa-1", "text": "Start rough draft", "done": true },
+        { "id": "dswa-2", "text": "Revise & polish final draft", "done": false },
+        { "id": "dswa-3", "text": "Check formatting/citations & submit", "done": false }
+      ]
+    },
+    {
+      "id": "oneill-presentation",
+      "title": "O'Neill Group Project — Presentation",
+      "course": "O'Neill",
+      "dueDate": "2026-12-11",
+      "dueLabel": "Fri, Dec 11",
+      "done": false,
+      "notes": "Presenting the group project next Friday.",
+      "links": [],
+      "steps": [
+        { "id": "on-p-1", "text": "Review your speaking part / slides", "done": false },
+        { "id": "on-p-2", "text": "Quick run-through with group before Friday", "done": false }
+      ]
+    },
+    {
+      "id": "sat-dec-5",
+      "title": "December SAT",
+      "course": "SAT",
+      "dueDate": "2026-12-05",
+      "dueLabel": "Sat, Dec 5",
+      "done": true,
+      "notes": "Completed! Scores drop around Dec 18.",
+      "links": [
+        { "label": "SAT Desmos Site", "url": "https://landrcy.github.io/SAT/" }
+      ],
+      "steps": [
+        { "id": "sat-1", "text": "Take the December SAT", "done": true }
+      ]
+    }
+  ]
+}
