@@ -3,16 +3,29 @@
   "tasks": [
     {
       "id": "dockswell-film-2",
-      "title": "Film Assignment 2",
+      "title": "Film Assignment 2 (Amistad)",
       "course": "Dockswell",
       "dueDate": "2026-12-06",
       "dueLabel": "Sun, Dec 6 (Tonight)",
       "done": false,
-      "notes": "Due tonight.",
-      "links": [],
+      "notes": "Amistad film assignment (50 pts). All 16 questions (Part 1 & Part 2) are drafted in your Google Doc — do a quick proofread, export as PDF, and submit before midnight.",
+      "links": [
+        {
+          "label": "Film Assignment 2 Doc (Amistad)",
+          "url": "https://docs.google.com/document/d/1DM0gKaAqBN_xdF7aOZOj6wUGp9PcMrxCRYNGprdNwFg/edit"
+        }
+      ],
       "steps": [
-        { "id": "df2-1", "text": "Finish Film Assignment 2", "done": false },
-        { "id": "df2-2", "text": "Proofread & submit before midnight", "done": false }
+        {
+          "id": "df2-1",
+          "text": "Transcribe & answer Part 1 (Q1–10) and Part 2 (Q11–16) in Google Doc",
+          "done": true
+        },
+        {
+          "id": "df2-2",
+          "text": "Proofread answers, export PDF & submit before midnight",
+          "done": false
+        }
       ]
     },
     {
@@ -25,8 +38,16 @@
       "notes": "Your part is already done — submitting with the group today.",
       "links": [],
       "steps": [
-        { "id": "on-sub-1", "text": "Complete individual part", "done": true },
-        { "id": "on-sub-2", "text": "Confirm final group submission today", "done": false }
+        {
+          "id": "on-sub-1",
+          "text": "Complete individual part",
+          "done": true
+        },
+        {
+          "id": "on-sub-2",
+          "text": "Confirm final group submission today",
+          "done": false
+        }
       ]
     },
     {
@@ -38,14 +59,36 @@
       "done": false,
       "notes": "Covers Sections 4.2–4.5 (Log graphs/domain, log properties, exp/log equations, growth/decay). You have a 99% right now — averaging ~69% across Test 4 and the Final locks in an A. Already scored 9/10 on 4.4–4.5 practice (5/5 on 4.5); focus today on 4.2–4.3 (#1–35 on Review PDF). TI-84 tips: ALPHA+Y= (n/d), logBASE, STO→X to check choices, and ALWAYS check log domains.",
       "links": [
-        { "label": "Test 4 Review PDF (#1–60 + Key)", "url": "https://drive.google.com/file/d/1mhbQunFpV96XVJ7g90HbSvxxPjtwR33g/view?usp=drivesdk" },
-        { "label": "College Algebra Drive Folder", "url": "https://drive.google.com/drive/folders/1Mnlygyk4GLg-FusA4ebwCXpWjjthEJLV" }
+        {
+          "label": "Test 4 Review PDF (#1–60 + Key)",
+          "url": "https://drive.google.com/file/d/1mhbQunFpV96XVJ7g90HbSvxxPjtwR33g/view?usp=drivesdk"
+        },
+        {
+          "label": "College Algebra Drive Folder",
+          "url": "https://drive.google.com/drive/folders/1Mnlygyk4GLg-FusA4ebwCXpWjjthEJLV"
+        }
       ],
       "steps": [
-        { "id": "m4-1", "text": "Master 4.4–4.5 (exp/log equations, 4-log cross-multiply, growth/decay, half-life, logistic, base e) — scored 9/10!", "done": true },
-        { "id": "m4-2", "text": "Review 4.2: evaluating logs, log graph shifts/reflections & domain (Test 4 Review #1–20)", "done": false },
-        { "id": "m4-3", "text": "Review 4.3: expanding & condensing log expressions (Test 4 Review #21–35)", "done": false },
-        { "id": "m4-4", "text": "Quick final check on tricky Test 4 Review #36–60 (watch sign flips & extraneous log answers)", "done": false }
+        {
+          "id": "m4-1",
+          "text": "Master 4.4–4.5 (exp/log equations, 4-log cross-multiply, growth/decay, half-life, logistic, base e) — scored 9/10!",
+          "done": true
+        },
+        {
+          "id": "m4-2",
+          "text": "Review 4.2: evaluating logs, log graph shifts/reflections & domain (Test 4 Review #1–20)",
+          "done": false
+        },
+        {
+          "id": "m4-3",
+          "text": "Review 4.3: expanding & condensing log expressions (Test 4 Review #21–35)",
+          "done": false
+        },
+        {
+          "id": "m4-4",
+          "text": "Quick final check on tricky Test 4 Review #36–60 (watch sign flips & extraneous log answers)",
+          "done": false
+        }
       ]
     },
     {
@@ -57,19 +100,59 @@
       "done": false,
       "notes": "Cal Poly San Luis Obispo (STEM) trifold vision board + written portfolio (9 pts total). Letter of Rec, 1-page BigFuture scholarship essay, 5 Ps research, B&W 1-page-per-category poster cards, and printable Cal Poly logo PDF are all ready — just print, assemble board, and prep 5-min peer mentor presentation.",
       "links": [
-        { "label": "SLS Capstone Google Doc", "url": "https://docs.google.com/document/d/1BGXr50lK25yJS245kLIQ9kl3HhAMqIi6CLnu9Ag8JC4/edit" },
-        { "label": "Poster Cards Tab (B&W Print)", "url": "https://docs.google.com/document/d/1BGXr50lK25yJS245kLIQ9kl3HhAMqIi6CLnu9Ag8JC4/edit?tab=t.t2a02jm3u0iv" },
-        { "label": "Cal Poly Logo Tracing PDF", "url": "https://drive.google.com/file/d/10TMHd_E2gjx38xic_neGNLUf37MwVVD9/view" },
-        { "label": "Capstone Instructions PDF", "url": "https://drive.google.com/file/d/14eeOBUHXAAAdRQOKFGEV_qMfQsV_SxVK/view" }
+        {
+          "label": "SLS Capstone Google Doc",
+          "url": "https://docs.google.com/document/d/1BGXr50lK25yJS245kLIQ9kl3HhAMqIi6CLnu9Ag8JC4/edit"
+        },
+        {
+          "label": "Poster Cards Tab (B&W Print)",
+          "url": "https://docs.google.com/document/d/1BGXr50lK25yJS245kLIQ9kl3HhAMqIi6CLnu9Ag8JC4/edit?tab=t.t2a02jm3u0iv"
+        },
+        {
+          "label": "Cal Poly Logo Tracing PDF",
+          "url": "https://drive.google.com/file/d/10TMHd_E2gjx38xic_neGNLUf37MwVVD9/view"
+        },
+        {
+          "label": "Capstone Instructions PDF",
+          "url": "https://drive.google.com/file/d/14eeOBUHXAAAdRQOKFGEV_qMfQsV_SxVK/view"
+        }
       ],
       "steps": [
-        { "id": "sls-1", "text": "Research Cal Poly SLO (5 Ps: Programs, Place, People, Process, Price)", "done": true },
-        { "id": "sls-2", "text": "Write & polish Personal Letter of Recommendation (3+ paragraphs)", "done": true },
-        { "id": "sls-3", "text": "Write & polish BigFuture Scholarship essay (1 page, double-spaced, 12pt)", "done": true },
-        { "id": "sls-4", "text": "Print B&W Poster Cards (5 pages), Cal Poly tracing logo, and campus/STEM photos", "done": false },
-        { "id": "sls-5", "text": "Assemble trifold vision board with all 5 Ps", "done": false },
-        { "id": "sls-6", "text": "Print Letter of Rec & BigFuture Scholarship essay to turn in", "done": false },
-        { "id": "sls-7", "text": "Practice 5-minute presentation for peer mentor group (Mon, Dec 7)", "done": false }
+        {
+          "id": "sls-1",
+          "text": "Research Cal Poly SLO (5 Ps: Programs, Place, People, Process, Price)",
+          "done": true
+        },
+        {
+          "id": "sls-2",
+          "text": "Write & polish Personal Letter of Recommendation (3+ paragraphs)",
+          "done": true
+        },
+        {
+          "id": "sls-3",
+          "text": "Write & polish BigFuture Scholarship essay (1 page, double-spaced, 12pt)",
+          "done": true
+        },
+        {
+          "id": "sls-4",
+          "text": "Print B&W Poster Cards (5 pages), Cal Poly tracing logo, and campus/STEM photos",
+          "done": false
+        },
+        {
+          "id": "sls-5",
+          "text": "Assemble trifold vision board with all 5 Ps",
+          "done": false
+        },
+        {
+          "id": "sls-6",
+          "text": "Print Letter of Rec & BigFuture Scholarship essay to turn in",
+          "done": false
+        },
+        {
+          "id": "sls-7",
+          "text": "Practice 5-minute presentation for peer mentor group (Mon, Dec 7)",
+          "done": false
+        }
       ]
     },
     {
@@ -81,42 +164,94 @@
       "done": false,
       "notes": "Cumulative final (20% of grade in D2L). Review class is Tue, Dec 8. Final Exam Review PDF is in your College Algebra Drive folder.",
       "links": [
-        { "label": "Final Exam Review PDF", "url": "https://drive.google.com/file/d/1Qr-HbNqJTMAmqoQn-snfrbyY2OZNxyls/view?usp=drivesdk" },
-        { "label": "College Algebra Drive Folder", "url": "https://drive.google.com/drive/folders/1Mnlygyk4GLg-FusA4ebwCXpWjjthEJLV" }
+        {
+          "label": "Final Exam Review PDF",
+          "url": "https://drive.google.com/file/d/1Qr-HbNqJTMAmqoQn-snfrbyY2OZNxyls/view?usp=drivesdk"
+        },
+        {
+          "label": "College Algebra Drive Folder",
+          "url": "https://drive.google.com/drive/folders/1Mnlygyk4GLg-FusA4ebwCXpWjjthEJLV"
+        }
       ],
       "steps": [
-        { "id": "mf-1", "text": "Attend Final Exam Review (Tue, Dec 8)", "done": false },
-        { "id": "mf-2", "text": "Work through Final Exam Review PDF (quadratics, functions, inverses, systems & logs)", "done": false },
-        { "id": "mf-3", "text": "Drill any weak topics from the review packet before Thursday", "done": false }
+        {
+          "id": "mf-1",
+          "text": "Attend Final Exam Review (Tue, Dec 8)",
+          "done": false
+        },
+        {
+          "id": "mf-2",
+          "text": "Work through Final Exam Review PDF (quadratics, functions, inverses, systems & logs)",
+          "done": false
+        },
+        {
+          "id": "mf-3",
+          "text": "Drill any weak topics from the review packet before Thursday",
+          "done": false
+        }
       ]
     },
     {
       "id": "dockswell-unit-3",
-      "title": "Dockswell Unit 3 Test",
+      "title": "Dockswell Exam 3 (Unit 3 Test)",
       "course": "Dockswell",
       "dueDate": "2026-12-10",
       "dueLabel": "Thu, Dec 10",
       "done": false,
-      "notes": "Unit 3 exam next Thursday.",
+      "notes": "Covers Chapters 10–11 & 13 + Weeks 12–15 PowerPoint notes & video clips (100 questions, 200 pts). You have 102.46% (666/650 pts) right now — with 50/50 on Film 2 and 95+ on SWA 3, you only need ~42–45% (84–89/200) on Exam 3 to lock in a 90% A, plus Exam 3 Extra Credit.",
       "links": [],
       "steps": [
-        { "id": "du3-1", "text": "Review Unit 3 notes and key terms", "done": false },
-        { "id": "du3-2", "text": "Complete practice / study guide", "done": false }
+        {
+          "id": "du3-1",
+          "text": "Review Chapters 10–11 & 13 and Weeks 12–15 PowerPoint notes & video clips",
+          "done": false
+        },
+        {
+          "id": "du3-2",
+          "text": "Complete Exam 3 Extra Credit (and Adams & Jefferson bonus if open)",
+          "done": false
+        }
       ]
     },
     {
       "id": "dockswell-swa-2",
-      "title": "Short Writing Assignment 2 — Final Draft",
+      "title": "Short Writing Assignment 3 — Final Draft",
       "course": "Dockswell",
       "dueDate": "2026-12-11",
       "dueLabel": "Fri, Dec 11",
       "done": false,
-      "notes": "Rough draft started; final draft due next Friday.",
-      "links": [],
+      "notes": "Topic #24: Three impacting issues that caused the U.S. Civil War to erupt in 1861 (100 pts). SWA 2 was already graded 99/100 (remember Dockswell's tip: include titles/roles for historical figures). Paragraphs 1 & 2 are written and formatted; Paragraphs 3–5 and Fig. 1–4 images remain.",
+      "links": [
+        {
+          "label": "Short Writing #3 Doc (Draft & Outline)",
+          "url": "https://docs.google.com/document/d/1mC31117RQ9zyW078rb1EJIkO-tcWYUy6AhqXOCwV-jA/edit"
+        },
+        {
+          "label": "Dockswell Short Writing Drive Folder",
+          "url": "https://drive.google.com/drive/folders/1cv5K_miLQwG4wt4buoGv1XPSs-AgjfZ7"
+        }
+      ],
       "steps": [
-        { "id": "dswa-1", "text": "Start rough draft", "done": true },
-        { "id": "dswa-2", "text": "Revise & polish final draft", "done": false },
-        { "id": "dswa-3", "text": "Check formatting/citations & submit", "done": false }
+        {
+          "id": "dswa-1",
+          "text": "Set up Topic #24 outline, verified sources & MLA template",
+          "done": true
+        },
+        {
+          "id": "dswa-2",
+          "text": "Write & polish Paragraph 1 (Intro) & Paragraph 2 (Kansas-Nebraska / Bleeding Kansas)",
+          "done": true
+        },
+        {
+          "id": "dswa-3",
+          "text": "Write Paragraphs 3–5 (Dred Scott & John Brown, Election of 1860 & Secession, Conclusion) with titles/roles for key figures",
+          "done": false
+        },
+        {
+          "id": "dswa-4",
+          "text": "Insert Fig. 1–4 images, fix small 'Southb' typo in Para 1, trim unused Works Cited & submit",
+          "done": false
+        }
       ]
     },
     {
@@ -129,8 +264,16 @@
       "notes": "Presenting the group project next Friday.",
       "links": [],
       "steps": [
-        { "id": "on-p-1", "text": "Review your speaking part / slides", "done": false },
-        { "id": "on-p-2", "text": "Quick run-through with group before Friday", "done": false }
+        {
+          "id": "on-p-1",
+          "text": "Review your speaking part / slides",
+          "done": false
+        },
+        {
+          "id": "on-p-2",
+          "text": "Quick run-through with group before Friday",
+          "done": false
+        }
       ]
     },
     {
@@ -142,10 +285,17 @@
       "done": true,
       "notes": "Completed! Scores drop around Dec 18.",
       "links": [
-        { "label": "SAT Desmos Site", "url": "https://landrcy.github.io/SAT/" }
+        {
+          "label": "SAT Desmos Site",
+          "url": "https://landrcy.github.io/SAT/"
+        }
       ],
       "steps": [
-        { "id": "sat-1", "text": "Take the December SAT", "done": true }
+        {
+          "id": "sat-1",
+          "text": "Take the December SAT",
+          "done": true
+        }
       ]
     }
   ]
